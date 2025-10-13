@@ -1,1 +1,3 @@
 Complete Ecommerce Backed project with db.
+Backend => Nodejs, express
+Database => mongodb
